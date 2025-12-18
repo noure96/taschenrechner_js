@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Taschenrechner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="rechner">
+        <input type="text" id="anzeige" readonly>
+
+        <div class="tasten">
+            <button onclick="eingabe('7')">7</button>
+            <button onclick="eingabe('8')">8</button>
+            <button onclick="eingabe('9')">9</button>
+            <button onclick="eingabe('/')">/</button>
+
+            <button onclick="eingabe('4')">4</button>
+            <button onclick="eingabe('5')">5</button>
+            <button onclick="eingabe('6')">6</button>
+            <button onclick="eingabe('*')">*</button>
+
+            <button onclick="eingabe('1')">1</button>
+            <button onclick="eingabe('2')">2</button>
+            <button onclick="eingabe('3')">3</button>
+            <button onclick="eingabe('-')">-</button>
+
+            <button onclick="eingabe('0')">0</button>
+            <button onclick="eingabe('.')">.</button>
+            <button onclick="berechnen()">=</button>
+            <button onclick="eingabe('+')">+</button>
+
+            <button class="clear" onclick="loeschen()">C</button>
+        </div>
+    </div>
+
+    <script src="funktionen.js"></script>
+</body>
+</html>

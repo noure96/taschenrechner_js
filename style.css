@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.rechner {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 260px;
+}
+
+#anzeige {
+    width: 95%;
+    height: 50px;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.tasten {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 45px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #e0e0e0;
+}
+
+button:nth-child(4n) {
+    background-color: #ff9800;
+    color: white;
+}
+
+button:nth-child(15) {
+    background-color: #4caf50;
+    color: white;
+}
+
+.clear {
+    grid-column: span 4;
+    background-color: #f44336;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
